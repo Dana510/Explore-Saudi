@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحلة إلى مدينة سعودية مجهولة - Explore Saudi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🌍 Explore Saudi</h1>
+            <p class="subtitle">رحلة إلى مدينة سعودية مجهولة</p>
+            <div class="authors">
+                <div class="author-item">
+                    <span class="author-icon">👤</span>
+                    <span class="author-name">دانا مفرح الزهراني</span>
+                </div>
+                <div class="author-item">
+                    <span class="author-icon">👤</span>
+                    <span class="author-name">ريناد محمد العتيبي</span>
+                </div>
+                <div class="author-item">
+                    <span class="author-icon">👤</span>
+                    <span class="author-name">م/سمية السفياني</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="content-wrapper">
+            <section class="city-section">
+                <div class="city-card">
+                    <div class="city-image-container">
+                        <img id="cityImage" src="images/saudi-flag.png" alt="علم المملكة العربية السعودية" class="city-image welcome-flag">
+                        <div class="welcome-overlay">
+                            <p class="welcome-subtitle">⭐ اضغط على الزر لبدء رحلتك ⭐</p>
+                        </div>
+                        <div class="image-overlay" id="imageOverlay"></div>
+                    </div>
+                    
+                    <div class="city-info">
+                        <h2 id="cityName" class="city-name">اضغط على الزر لاكتشاف مدينة</h2>
+                        
+                        <div class="city-details">
+                            <div class="detail-item">
+                                <span class="icon">📍</span>
+                                <div>
+                                    <strong>المنطقة:</strong>
+                                    <p id="cityRegion">---</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <span class="icon">👥</span>
+                                <div>
+                                    <strong>عدد السكان:</strong>
+                                    <p id="cityPopulation">---</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <span class="icon">ℹ️</span>
+                                <div>
+                                    <strong>نبذة عن المدينة:</strong>
+                                    <p id="cityDescription">---</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <span class="icon">🏛️</span>
+                                <div>
+                                    <strong>أشهر المعالم:</strong>
+                                    <ul id="cityLandmarks" class="landmarks-list">
+                                        <li>---</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="discoverBtn" class="discover-btn">
+                    🔘  اكتشف مدينة جديدة
+                </button>
+            </section>
+
+            <section class="passport-section">
+                <div class="passport">
+                    <div class="passport-header">
+                        <h3>🛂 جواز السفر الافتراضي</h3>
+                        <p class="passport-subtitle">المدن التي قمت بزيارتها</p>
+                    </div>
+                    
+                    <div class="passport-stats">
+                        <div class="stat">
+                            <span class="stat-number" id="visitedCount">0</span>
+                            <span class="stat-label">مدينة مكتشفة</span>
+                        </div>
+                    </div>
+                    
+                    <div id="stampsContainer" class="stamps-container">
+                        <p class="empty-message">ابدأ رحلتك لجمع الأختام! 🎫</p>
+                    </div>
+                    
+                    <button id="resetBtn" class="reset-btn">🔄 إعادة تعيين الجواز</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Explore Saudi - استكشف جمال المملكة العربية السعودية 🇸🇦</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
